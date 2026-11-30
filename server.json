@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
-  "name": "io.github.ghilmannafadza/zieads",
+  "name": "io.github.Ghilmannafadza/zieads",
   "title": "ZieAds",
   "description": "Social media and ads in your AI assistant: posts, comments, analytics, ads and competitor ads.",
   "version": "1.0.0",
   "websiteUrl": "https://www.zieads.com/mcp",
   "repository": {
-    "url": "https://github.com/ghilmannafadza/zieads-mcp",
+    "url": "https://github.com/Ghilmannafadza/zieads-mcp",
     "source": "github"
   },
   "remotes": [
